@@ -1,0 +1,33 @@
+@media (min-width: 1536px) {
+  .width {
+    width: 93% !important;
+  }
+}
+
+@media (min-width: 1810px) {
+  .width {
+    width: 80% !important;
+  }
+}
+
+@media (min-width: 2050px) {
+  .width {
+    width: 70% !important;
+  }
+}
+
+@media (min-width: 2150px) {
+  .width {
+    width: 65% !important;
+  }
+}
+
+.list-style-noen{
+  list-style: none !important;
+}
+
+@media (max-width: 410px) {
+  .card-width{
+    width: 160px !important; 
+}
+}

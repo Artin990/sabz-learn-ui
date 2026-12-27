@@ -1,0 +1,11 @@
+.filter-transparent{
+      mask-image: linear-gradient(
+    180deg,
+    black 45%,
+    transparent 100%
+  );
+}
+
+.filter-transparent-none{
+    mask-image:none !important;
+}

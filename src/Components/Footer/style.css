@@ -1,0 +1,36 @@
+.list-style-type {
+  list-style: square !important;
+}
+
+.list-style-noen{
+  list-style: none !important;
+}
+
+li::marker {
+  color: #1eb35b;
+}
+
+@media (min-width: 1536px) {
+  .width {
+    width: 93% !important;
+  }
+}
+
+@media (min-width: 1810px) {
+  .width {
+    width: 80% !important;
+  }
+}
+
+@media (min-width: 2050px) {
+  .width {
+    width: 70% !important;
+  }
+}
+
+@media (min-width: 2150px) {
+  .width {
+    width: 65% !important;
+  }
+}
+

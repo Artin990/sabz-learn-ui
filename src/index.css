@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import 'tailwind-animations'; 
+@import "tailwindcss-animated";
+
+@font-face {
+  font-family: "IRANYekan";
+  src: url("/sabz-learn-ui/assets/Fonts/IRANYekanXFaNum-Black.ttf");
+}
+@font-face {
+  font-family: "IRANYekanRe";
+  src: url("/sabz-learn-ui/assets/Fonts/IRANYekanXFaNum-Regular.ttf");
+}
+@font-face {
+  font-family: "IRANYekanBo";
+  src: url("/sabz-learn-ui/assets/Fonts/IRANYekanXFaNum-Bold.ttf");
+}
+
+* {
+  font-family: "IRANYekan";
+  direction: rtl;
+}
+
+.fontRe {
+  font-family: "IRANYekanRe" !important;
+}
+
+.fontBo {
+  font-family: "IRANYekanBo" !important;
+}
