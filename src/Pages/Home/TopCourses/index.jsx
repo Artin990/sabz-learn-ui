@@ -1,3 +1,4 @@
+import { fetchStatic } from "../../../Utils/staticFetch";
 import React, { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
@@ -16,7 +17,7 @@ export default function TopCourses() {
   useEffect(() => {
     (async () => {
       try {
-        const res = await fetch("http://localhost:3000/data");
+        const res = await fetchStatic("data");
         const data = await res.json();
         setCourses(data.items);
         if (res.ok) {

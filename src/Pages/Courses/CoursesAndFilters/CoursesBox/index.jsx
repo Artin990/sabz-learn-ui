@@ -1,3 +1,4 @@
+import { fetchStatic } from "../../../../Utils/staticFetch";
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import notify from "../../../../Components/Utils";
@@ -21,7 +22,7 @@ export default function CoursesBox({
   useEffect(() => {
     (async () => {
       try {
-        const res = await fetch("http://localhost:3000/data");
+        const res = await fetchStatic("data");
         const data = await res.json();
         setCourses(data.items);
         if (res.ok) {

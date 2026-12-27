@@ -1,3 +1,4 @@
+import { fetchStatic } from "../../Utils/staticFetch";
 import React, { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { getAuth } from "../../Context/AuthContext";
@@ -18,7 +19,7 @@ export default function Login() {
   useEffect(() => {
     (async () => {
       try {
-        const res = await fetch("http://localhost:3000/users");
+        const res = await fetchStatic("users");
         const data = await res.json();
         setAllUser(data);
       } catch (error) {

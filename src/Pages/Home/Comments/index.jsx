@@ -1,3 +1,4 @@
+import { fetchStatic } from "../../../Utils/staticFetch";
 import React, { useEffect, useState } from "react";
 import { Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -12,7 +13,7 @@ export default function Comments() {
   useEffect(() => {
     (async () => {
       try {
-        const res = await fetch("http://localhost:3000/comments");
+        const res = await fetchStatic("comments");
         const data = await res.json();
         setCommnets(data);
         if (res.ok) {

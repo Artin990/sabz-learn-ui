@@ -1,3 +1,4 @@
+import { fetchStatic } from "../../Utils/staticFetch";
 import React, { useEffect, useState } from "react";
 import Navbar from "../../Components/Navbar";
 import Footer from "../../Components/Footer";
@@ -10,7 +11,7 @@ export default function CoursesDetails() {
   useEffect(() => {
     (async () => {
       try {
-        const res = await fetch("http://localhost:3000/data/");
+        const res = await fetchStatic("data/");
         const data = await res.json();
         const thisCourse = data.items.find((item) => item.slug == slug);
         setCourse(thisCourse);
