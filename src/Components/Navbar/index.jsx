@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./style.css";
 import { getAuth } from "../../Context/AuthContext";
-import notify from "../Utils/index";
+import notify from "../Utils";
 import useToggle from "../../Hooks/UseToggle";
 import { useEffect } from "react";
 
